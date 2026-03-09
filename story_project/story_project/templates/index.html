@@ -1,0 +1,20 @@
+<html>
+<head>
+<title>Cartoon Story Generator</title>
+</head>
+
+<body>
+
+<h2>Multilingual Cartoon Story Generator</h2>
+
+<form method="post" enctype="multipart/form-data">
+{% csrf_token %}
+
+{{ form.as_p }}
+
+<button type="submit">Generate Story</button>
+
+</form>
+
+</body>
+</html>
